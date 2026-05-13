@@ -1,0 +1,36 @@
+TYPESCRIPT_GUIDE
+
+To install and run,
+
+1. open that folder in vs code
+2. in terminal -> npm init -y
+3. -> npm i typescript (in each project)
+4. -> npx tsc --init
+5. create -> index.ts
+6. write your code
+7. -> npx tsc -b (index.js fill get formed)
+8. -> node index.js (go get output)
+
+// now in ts file whenever we do "npx tsc -b", all ts files will generate their js files, hence also while making github repo they will be uploaded which of no logical use to have both ts and js
+// so now,
+
+9. -> create folder src
+10. -> add ts files in src
+11. -> go to tsconfig.json
+12. -> uncomment this : // "rootDir": "./src",
+                    // "outDir": "./dist",
+
+13. -> and so add dist folder to git ignore.
+14. -> node dist/index.js
+
+TO USE EXPRESS AND ZOD --------------
+
+15. -> npm i express @types/express zod
+16. -> go to package.json and replace "type": "commonjs" with   "type": "module", [ enableing ES Modules, fixing import issue]
+
+6️⃣ File extensions rule (ESM only)
+In ES Modules, Node needs extensions:
+// TS
+import userRouter from "./routes/user.js";
+Even though the file is .ts, you write .js.
+
